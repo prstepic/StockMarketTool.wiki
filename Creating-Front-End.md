@@ -12,4 +12,7 @@ Default ([Vue 2] babel, eslint)
 5. To run the front-end independently using a npm created service
 $ npm run serve
 
+6. Add Vue router to the project
+(within front-end directory)
+$ vue add router
 
