@@ -16,3 +16,9 @@ $ npm run serve
 (within front-end directory)
 $ vue add router
 
+
+Vue Router
+Vue Router will create a "router" and "views" folder directory
+"views" will contain files automatically created, these can be removed. The vue files in this directory represent the pages on the web app.
+The router folder contains a script file "index.js". The views needs to be imported into this .js file and added to the routes variable.
+
