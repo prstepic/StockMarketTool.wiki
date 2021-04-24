@@ -10,3 +10,4 @@ ticker: string,
 lastPrice: double
 }
 ]
+'''
