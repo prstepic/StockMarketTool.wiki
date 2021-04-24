@@ -24,3 +24,12 @@ This is the data that will be sent to the front end when the user requests to vi
   "t": int
 }
 ```
+# Front End
+### Dashboard Data format
+Each stock in the dashboard is an item in a list of objects, those objects follow the below format
+```
+{
+ticker: string,
+lastPrice: double
+}
+```
