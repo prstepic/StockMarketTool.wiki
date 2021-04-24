@@ -6,4 +6,4 @@ $ npm init
 4. Install necessary node modules
 $ npm install <node_module>
 5. Run the server
-$ node <server file>
+$ npx nodemon --exec npx babel-node src/server.js
